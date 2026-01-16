@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.DS_Store
+downloads/
+aliyun_downloads/
+docs_list.json
+yx_config.json
+.yx_config.json
+venv/
